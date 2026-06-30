@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+solution.nbconvert.ipynb
+
+# Virtual environments
+.venv
+
+# Data (large files, download separately from Kaggle)
+data/
