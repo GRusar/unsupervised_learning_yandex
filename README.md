@@ -24,7 +24,7 @@
 
 Скриншот с лидерборда — в первой ячейке `solution.ipynb`.
 
-## Воспроизводимость
+## How to run
 
 Данные (`Run200_Wave_0_1.txt`) скачиваются со страницы соревнования на Kaggle и кладутся в папку `data/`.
 
@@ -32,3 +32,4 @@
 uv sync
 uv run jupyter nbconvert --to notebook --execute solution.ipynb
 ```
+Или запустить ноутбук вручную.
